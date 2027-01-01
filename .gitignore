@@ -1,0 +1,13 @@
+# file nang hoac tai lai duoc
+.venv/
+hf/
+models/
+cai-dat/
+node_modules/
+thu-may/
+**/work/
+**/voice.wav
+__pycache__/
+# file rieng
+.env
+*.key

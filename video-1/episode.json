@@ -1,0 +1,299 @@
+{
+ "title": "Nếu bạn bưng phở 10 năm và thành người mạnh nhất thế giới",
+ "lang": "vi",
+ "captions": false,
+ "tail": 1.6,
+ "cast": {
+  "mai": {
+   "name": "Mai",
+   "build": "strong",
+   "hair": "long",
+   "hairColor": "#4a2338",
+   "skin": "#ffe2c8",
+   "outfit": "sport",
+   "color": "#14c9b1",
+   "accent": "#ffce36",
+   "bottom": "pants",
+   "pants": "#29395e",
+   "shoes": "#ff5845",
+   "extras": []
+  },
+  "mainho": {
+   "name": "Mai ngày đầu",
+   "build": "slim",
+   "hair": "long",
+   "hairColor": "#4a2338",
+   "skin": "#ffe2c8",
+   "outfit": "sport",
+   "color": "#14c9b1",
+   "accent": "#ffce36",
+   "bottom": "pants",
+   "pants": "#29395e",
+   "shoes": "#ff5845",
+   "extras": []
+  },
+  "sieu": {
+   "name": "Mai siêu nhân",
+   "build": "strong",
+   "hair": "long",
+   "hairColor": "#4a2338",
+   "skin": "#ffe2c8",
+   "outfit": "hero",
+   "color": "#14c9b1",
+   "accent": "#ffce36",
+   "bottom": "pants",
+   "pants": "#29395e",
+   "shoes": "#ff5845",
+   "extras": [
+    "cape"
+   ]
+  },
+  "me": {
+   "kind": "stick",
+   "bottom": "pants",
+   "extras": [
+    "belt"
+   ],
+   "name": "Mẹ",
+   "build": "round",
+   "hair": "bun",
+   "hairColor": "#5b4a52",
+   "skin": "#ffdcbf",
+   "outfit": "tee",
+   "color": "#a457c9",
+   "accent": "#ffe9a8",
+   "pants": "#3c3350",
+   "shoes": "#8a5534"
+  },
+  "chu": {
+   "kind": "stick",
+   "bottom": "pants",
+   "extras": [
+    "beard"
+   ],
+   "name": "Chú",
+   "build": "normal",
+   "hair": "short",
+   "hairColor": "#22252f",
+   "skin": "#f3c79b",
+   "outfit": "jacket",
+   "color": "#ff973d",
+   "accent": "#fffbed",
+   "pants": "#4b5870",
+   "shoes": "#2b3444",
+   "lashes": false
+  },
+  "co": {
+   "kind": "stick",
+   "bottom": "pants",
+   "extras": [
+    "glasses"
+   ],
+   "name": "Cô",
+   "build": "normal",
+   "hair": "bob",
+   "hairColor": "#8a3d1f",
+   "skin": "#ffe2c8",
+   "outfit": "dress",
+   "color": "#ff5f8f",
+   "accent": "#fffbed",
+   "pants": "#ffe2c8",
+   "shoes": "#a8325c"
+  },
+  "bac": {
+   "kind": "stick",
+   "bottom": "pants",
+   "extras": [],
+   "name": "Bác",
+   "build": "tall",
+   "hair": "bald",
+   "hairColor": "#999",
+   "skin": "#eebd92",
+   "outfit": "suit",
+   "color": "#4a78c9",
+   "accent": "#ffce36",
+   "pants": "#2c3c60",
+   "shoes": "#2b3444",
+   "lashes": false
+  },
+  "be": {
+   "kind": "stick",
+   "bottom": "pants",
+   "extras": [
+    "cap"
+   ],
+   "name": "Bé",
+   "build": "kid",
+   "hair": "short",
+   "hairColor": "#2a1c16",
+   "skin": "#ffdcbf",
+   "outfit": "hoodie",
+   "color": "#58b368",
+   "accent": "#fffbed",
+   "pants": "#395",
+   "shoes": "#ff5845",
+   "lashes": false
+  }
+ },
+ "shots": [
+  {
+   "line": 1,
+   "type": "custom",
+   "draw": "bung"
+  },
+  {
+   "line": 1,
+   "type": "custom",
+   "draw": "lao",
+   "at": "thì",
+   "sfx": "whoosh"
+  },
+  {
+   "line": 2,
+   "type": "custom",
+   "draw": "gio",
+   "sfx": "thud",
+   "sfxAt": 0.45
+  },
+  {
+   "line": 3,
+   "type": "custom",
+   "draw": "im",
+   "sfx": "tick"
+  },
+  {
+   "line": 3,
+   "type": "custom",
+   "draw": "lo",
+   "at": "Còn",
+   "sfx": "pop"
+  },
+  {
+   "line": 4,
+   "type": "custom",
+   "draw": "nam",
+   "sfx": "whoosh"
+  },
+  {
+   "line": 5,
+   "type": "custom",
+   "draw": "run",
+   "sfx": "sad"
+  },
+  {
+   "line": 6,
+   "type": "custom",
+   "draw": "noi",
+   "sfx": "pop",
+   "sfxAt": 0.15
+  },
+  {
+   "line": 7,
+   "type": "custom",
+   "draw": "gao",
+   "sfx": "thud"
+  },
+  {
+   "line": 8,
+   "type": "custom",
+   "draw": "tu",
+   "sfx": "pop"
+  },
+  {
+   "line": 8,
+   "type": "custom",
+   "draw": "tu2",
+   "at": "cầm",
+   "sfx": "thud"
+  },
+  {
+   "line": 9,
+   "type": "custom",
+   "draw": "tuong",
+   "sfx": "pop"
+  },
+  {
+   "line": 10,
+   "type": "custom",
+   "draw": "homnay",
+   "sfx": "ding"
+  },
+  {
+   "line": 10,
+   "type": "custom",
+   "draw": "votay",
+   "at": "Người",
+   "sfx": "sparkle"
+  },
+  {
+   "line": 11,
+   "type": "custom",
+   "draw": "manhnhat",
+   "sfx": "ding"
+  },
+  {
+   "line": 12,
+   "type": "custom",
+   "draw": "hoi",
+   "sfx": "pop"
+  },
+  {
+   "line": 13,
+   "type": "custom",
+   "draw": "hoime",
+   "sfx": "pop"
+  },
+  {
+   "line": 14,
+   "type": "custom",
+   "draw": "imlang",
+   "sfx": "sparkle",
+   "sfxAt": 0.5
+  },
+  {
+   "line": 15,
+   "type": "custom",
+   "draw": "ngontay",
+   "sfx": "thud",
+   "sfxAt": 0.95
+  },
+  {
+   "line": 16,
+   "type": "custom",
+   "draw": "dattay",
+   "sfx": "whoosh",
+   "sfxAt": 0.2
+  },
+  {
+   "line": 17,
+   "type": "custom",
+   "draw": "ban3",
+   "sfx": "ding"
+  },
+  {
+   "line": 18,
+   "type": "custom",
+   "draw": "hieu",
+   "sfx": "sparkle",
+   "sfxAt": 0.3
+  },
+  {
+   "line": 19,
+   "type": "custom",
+   "draw": "yeu",
+   "sfx": "sad"
+  },
+  {
+   "line": 20,
+   "type": "custom",
+   "draw": "rua",
+   "sfx": "sparkle"
+  },
+  {
+   "line": 21,
+   "type": "custom",
+   "draw": "hoiban",
+   "sfx": "ding"
+  }
+ ]
+}

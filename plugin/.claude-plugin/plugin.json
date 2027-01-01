@@ -1,0 +1,7 @@
+{
+  "name": "thanh-hai-learn-ai-hoat-hinh",
+  "version": "1.3.0",
+  "description": "Thanh Hải Learn AI: dựng video hoạt hình 2D (what if, giải thích, hài) theo file giọng đọc của bạn, với nhân vật tự thiết kế: người que hoặc con muỗi. Có làm 3 ảnh thumbnail cùng nhân vật, có viết kịch bản để bạn thu giọng. Tự kiểm tra máy và đề xuất cài phần còn thiếu.",
+  "author": { "name": "Thanh Hải Learn AI" },
+  "keywords": ["Thanh Hải Learn AI", "hoạt hình", "người que", "what if", "video", "kịch bản", "dựng video", "stick figure", "animation"]
+}

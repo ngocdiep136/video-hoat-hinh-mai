@@ -1,0 +1,8 @@
+{
+  "name": "thanh-hai-learn-ai",
+  "description": "Plugin làm video của Thanh Hải Learn AI",
+  "owner": { "name": "Thanh Hải Learn AI" },
+  "plugins": [
+    { "name": "thanh-hai-learn-ai-hoat-hinh", "source": "./", "description": "Thanh Hải Learn AI: thiết kế nhân vật và dựng video hoạt hình 2D theo file giọng đọc, làm thumbnail" }
+  ]
+}

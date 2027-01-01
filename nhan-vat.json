@@ -1,0 +1,16 @@
+{
+ "mai": {
+  "name": "Mai",
+  "build": "strong",
+  "hair": "long",
+  "hairColor": "#4a2338",
+  "skin": "#ffe2c8",
+  "outfit": "sport",
+  "color": "#14c9b1",
+  "accent": "#ffce36",
+  "bottom": "pants",
+  "pants": "#29395e",
+  "shoes": "#ff5845",
+  "extras": []
+ }
+}

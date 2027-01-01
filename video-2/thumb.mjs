@@ -1,0 +1,9 @@
+import {thumb,hero,big,street,kitchen,split,weight,arrow,lit,rays} from '../engine/thumbkit.mjs'
+import {at,box,dot,path,line,ov,curve,text,I,W,RED,SUN} from '../engine/look.mjs'
+const bowl=(x,y,z,r=0)=>at(x,y,z,()=>lit(()=>{ov(0,-62,104,26,'#f6d48a',8);for(let i=0;i<5;i++)curve(-78+i*34,-62,-60+i*34,-84,-40+i*34,-44,-22+i*34,-64,6,'#fff6dc');ov(-30,-68,30,11,'#b5533c',4);ov(34,-60,28,10,'#c9664a',4);dot(4,-74,8,'#3fae5a');path('M-106 -62 Q-98 14 -44 20 H44 Q98 14 106 -62 Q0 -22 -106 -62Z','#fffdf3',8);path('M-92 -24 Q0 14 92 -24 L88 -12 Q0 26 -88 -12Z','#2f7fd0');box(-36,18,72,14,5,'#dfe9f2',7)}),r)
+const truck=(x,y,z,r=0)=>at(x,y,z,()=>lit(()=>{box(232,-452,620,366,18,'#f4f7fb',11);box(232,-170,620,44,0,'#2f7fd0');path('M0 -92 V-214 Q6 -236 30 -244 L74 -372 Q82 -392 106 -392 H226 V-92Z','#2f7fd0',11);path('M52 -246 L92 -356 H196 V-246Z','#bfeeff',8);dot(128,-300,24,W,6);dot(122,-300,9,I);box(-16,-122,262,40,10,'#56657a',9);dot(20,-168,23,'#fff3a8',8);for(const X of [122,640,776]){dot(X,-52,64,'#2b3444',10);dot(X,-52,30,'#cfd9e4',7)}}),r)
+export const thumbs={
+ a:thumb(()=>{split(()=>{kitchen();hero('mainho',{x:440,y:1120,size:1.45,mood:'scared',pose:'hold'});bowl(440,715,1.5,.1)},()=>{street(1400);hero('mai',{x:1400,y:1180,size:1.4,mood:'brave',pose:'lift'});truck(930,345,1.05,-.03)},{at:900});big('NGÀY 1',400,120,165,'#ffffff');big('10 NĂM SAU',1290,950,150,'#ffe600',{max:680})}),
+ b:thumb(()=>{street(900);truck(1010,1000,1.55);hero('mai',{x:520,y:1230,size:1.7,mood:'shock',pose:'point'});big('1 TAY?',1420,140,210,'#ffe600',{max:820})}),
+ c:thumb(()=>{rays(960,560,'#7b2ff2','#a86bff');hero('mai',{x:470,y:1590,size:2.15,mood:'shock',pose:'shock'});hero('me',{x:1400,y:1590,size:2.15,mood:'smug',pose:'hips',face:'left',glow:'#ffe600'});big('MẸ GIẤU GÌ?',960,960,180,'#ffe600',{max:1300})}),
+}

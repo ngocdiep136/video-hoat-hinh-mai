@@ -1,0 +1,132 @@
+{
+ "mai": {
+  "name": "Mai",
+  "build": "strong",
+  "hair": "long",
+  "hairColor": "#4a2338",
+  "skin": "#ffe2c8",
+  "outfit": "sport",
+  "color": "#14c9b1",
+  "accent": "#ffce36",
+  "bottom": "pants",
+  "pants": "#29395e",
+  "shoes": "#ff5845",
+  "extras": []
+ },
+ "mainho": {
+  "name": "Mai ngày đầu",
+  "build": "slim",
+  "hair": "long",
+  "hairColor": "#4a2338",
+  "skin": "#ffe2c8",
+  "outfit": "sport",
+  "color": "#14c9b1",
+  "accent": "#ffce36",
+  "bottom": "pants",
+  "pants": "#29395e",
+  "shoes": "#ff5845",
+  "extras": []
+ },
+ "sieu": {
+  "name": "Mai siêu nhân",
+  "build": "strong",
+  "hair": "long",
+  "hairColor": "#4a2338",
+  "skin": "#ffe2c8",
+  "outfit": "hero",
+  "color": "#14c9b1",
+  "accent": "#ffce36",
+  "bottom": "pants",
+  "pants": "#29395e",
+  "shoes": "#ff5845",
+  "extras": [
+   "cape"
+  ]
+ },
+ "me": {
+  "kind": "stick",
+  "bottom": "pants",
+  "extras": [
+   "belt"
+  ],
+  "name": "Mẹ",
+  "build": "round",
+  "hair": "bun",
+  "hairColor": "#5b4a52",
+  "skin": "#ffdcbf",
+  "outfit": "tee",
+  "color": "#a457c9",
+  "accent": "#ffe9a8",
+  "pants": "#3c3350",
+  "shoes": "#8a5534"
+ },
+ "chu": {
+  "kind": "stick",
+  "bottom": "pants",
+  "extras": [
+   "beard"
+  ],
+  "name": "Chú",
+  "build": "normal",
+  "hair": "short",
+  "hairColor": "#22252f",
+  "skin": "#f3c79b",
+  "outfit": "jacket",
+  "color": "#ff973d",
+  "accent": "#fffbed",
+  "pants": "#4b5870",
+  "shoes": "#2b3444",
+  "lashes": false
+ },
+ "co": {
+  "kind": "stick",
+  "bottom": "pants",
+  "extras": [
+   "glasses"
+  ],
+  "name": "Cô",
+  "build": "normal",
+  "hair": "bob",
+  "hairColor": "#8a3d1f",
+  "skin": "#ffe2c8",
+  "outfit": "dress",
+  "color": "#ff5f8f",
+  "accent": "#fffbed",
+  "pants": "#ffe2c8",
+  "shoes": "#a8325c"
+ },
+ "bac": {
+  "kind": "stick",
+  "bottom": "pants",
+  "extras": [],
+  "name": "Bác",
+  "build": "tall",
+  "hair": "bald",
+  "hairColor": "#999",
+  "skin": "#eebd92",
+  "outfit": "suit",
+  "color": "#4a78c9",
+  "accent": "#ffce36",
+  "pants": "#2c3c60",
+  "shoes": "#2b3444",
+  "lashes": false
+ },
+ "be": {
+  "kind": "stick",
+  "bottom": "pants",
+  "extras": [
+   "cap"
+  ],
+  "name": "Bé",
+  "build": "kid",
+  "hair": "short",
+  "hairColor": "#2a1c16",
+  "skin": "#ffdcbf",
+  "outfit": "hoodie",
+  "color": "#58b368",
+  "accent": "#fffbed",
+  "pants": "#395",
+  "shoes": "#ff5845",
+  "lashes": false
+ }
+}
